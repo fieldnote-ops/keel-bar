@@ -32,18 +32,7 @@ Most bar monitors only poll `/proc` percentages and run separate background time
 sudo pacman -U https://github.com/fieldnote-ops/keel/releases/latest/download/keel-x86_64.pkg.tar.zst
 ```
 
-<details>
-<summary>Alternative: build from source in user-space (x86_64 or aarch64, zero root required)</summary>
-
-```bash
-sudo pacman -S --needed cmake ninja pkgconf qt6-base qt6-declarative qt6-svg systemd-libs
-git clone https://github.com/fieldnote-ops/keel.git
-cd keel
-./scripts/install.sh --no-plugin
-```
-
-*(Or build an Arch package locally via `cd packaging && makepkg -si`.)*
-</details>
+*(For `aarch64` or source/PKGBUILD builds without prebuilt binaries, see the build instructions and `SHA256SUMS` verification steps in [`fieldnote-ops/keel`](https://github.com/fieldnote-ops/keel#installation).)*
 
 ### Step 2 — Install & Enable This Bar Plugin
 
